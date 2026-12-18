@@ -1,0 +1,5 @@
+# Anleitungen bleiben lokal (nicht zu GitHub)
+Anleitung_*.pdf
+
+# Geheimnisse nie ins Repo
+.env
